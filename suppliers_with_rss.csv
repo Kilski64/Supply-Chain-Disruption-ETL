@@ -1,0 +1,101 @@
+name,alias,industry,rss_link
+Apple,Apple Inc.,Technology & Electronics,https://news.google.com/rss/search?q=Apple&hl=en-US&gl=US&ceid=US:en
+Samsung Electronics,Samsung,Technology & Electronics,https://news.google.com/rss/search?q=Samsung%20Electronics&hl=en-US&gl=US&ceid=US:en
+Dell Technologies,Dell,Technology & Electronics,https://news.google.com/rss/search?q=Dell%20Technologies&hl=en-US&gl=US&ceid=US:en
+HP Inc.,HP,Technology & Electronics,https://news.google.com/rss/search?q=HP%20Inc.&hl=en-US&gl=US&ceid=US:en
+Lenovo,Lenovo Group,Technology & Electronics,https://news.google.com/rss/search?q=Lenovo&hl=en-US&gl=US&ceid=US:en
+Foxconn,Hon Hai Precision Industry,Technology & Electronics,https://news.google.com/rss/search?q=Foxconn&hl=en-US&gl=US&ceid=US:en
+TSMC,Taiwan Semiconductor Manufacturing Company,Technology & Electronics,https://news.google.com/rss/search?q=TSMC&hl=en-US&gl=US&ceid=US:en
+Intel,Intel Corporation,Technology & Electronics,https://news.google.com/rss/search?q=Intel&hl=en-US&gl=US&ceid=US:en
+Cisco Systems,Cisco,Technology & Electronics,https://news.google.com/rss/search?q=Cisco%20Systems&hl=en-US&gl=US&ceid=US:en
+Sony,Sony Group,Technology & Electronics,https://news.google.com/rss/search?q=Sony&hl=en-US&gl=US&ceid=US:en
+Walmart,Walmart Inc.,Retail & E-commerce,https://news.google.com/rss/search?q=Walmart&hl=en-US&gl=US&ceid=US:en
+Amazon,Amazon.com,Retail & E-commerce,https://news.google.com/rss/search?q=Amazon&hl=en-US&gl=US&ceid=US:en
+Costco,Costco Wholesale,Retail & E-commerce,https://news.google.com/rss/search?q=Costco&hl=en-US&gl=US&ceid=US:en
+Target,Target Corporation,Retail & E-commerce,https://news.google.com/rss/search?q=Target&hl=en-US&gl=US&ceid=US:en
+Alibaba,Alibaba Group,Retail & E-commerce,https://news.google.com/rss/search?q=Alibaba&hl=en-US&gl=US&ceid=US:en
+IKEA,Inter IKEA Group,Retail & E-commerce,https://news.google.com/rss/search?q=IKEA&hl=en-US&gl=US&ceid=US:en
+Home Depot,The Home Depot,Retail & E-commerce,https://news.google.com/rss/search?q=Home%20Depot&hl=en-US&gl=US&ceid=US:en
+Zara,Inditex,Retail & E-commerce,https://news.google.com/rss/search?q=Zara&hl=en-US&gl=US&ceid=US:en
+H&M,H&M Group,Retail & E-commerce,https://news.google.com/rss/search?q=H%26M&hl=en-US&gl=US&ceid=US:en
+Best Buy,Best Buy Co.,Retail & E-commerce,https://news.google.com/rss/search?q=Best%20Buy&hl=en-US&gl=US&ceid=US:en
+Toyota,Toyota Motor Corporation,Automotive,https://news.google.com/rss/search?q=Toyota&hl=en-US&gl=US&ceid=US:en
+Volkswagen Group,VW Group,Automotive,https://news.google.com/rss/search?q=Volkswagen%20Group&hl=en-US&gl=US&ceid=US:en
+Tesla,Tesla Inc.,Automotive,https://news.google.com/rss/search?q=Tesla&hl=en-US&gl=US&ceid=US:en
+Ford,Ford Motor Company,Automotive,https://news.google.com/rss/search?q=Ford&hl=en-US&gl=US&ceid=US:en
+General Motors,GM,Automotive,https://news.google.com/rss/search?q=General%20Motors&hl=en-US&gl=US&ceid=US:en
+BMW,Bayerische Motoren Werke,Automotive,https://news.google.com/rss/search?q=BMW&hl=en-US&gl=US&ceid=US:en
+Honda,Honda Motor Co.,Automotive,https://news.google.com/rss/search?q=Honda&hl=en-US&gl=US&ceid=US:en
+Hyundai,Hyundai Motor Company,Automotive,https://news.google.com/rss/search?q=Hyundai&hl=en-US&gl=US&ceid=US:en
+Stellantis,Stellantis N.V.,Automotive,https://news.google.com/rss/search?q=Stellantis&hl=en-US&gl=US&ceid=US:en
+Nissan,Nissan Motor Co.,Automotive,https://news.google.com/rss/search?q=Nissan&hl=en-US&gl=US&ceid=US:en
+Nestlé,Nestle S.A.,Food & Beverage,https://news.google.com/rss/search?q=Nestl%C3%A9&hl=en-US&gl=US&ceid=US:en
+PepsiCo,Pepsi,Food & Beverage,https://news.google.com/rss/search?q=PepsiCo&hl=en-US&gl=US&ceid=US:en
+Coca-Cola,The Coca-Cola Company,Food & Beverage,https://news.google.com/rss/search?q=Coca-Cola&hl=en-US&gl=US&ceid=US:en
+Unilever,Unilever PLC,Food & Beverage,https://news.google.com/rss/search?q=Unilever&hl=en-US&gl=US&ceid=US:en
+McDonald's,McDonald's Corporation,Food & Beverage,https://news.google.com/rss/search?q=McDonald%27s&hl=en-US&gl=US&ceid=US:en
+Starbucks,Starbucks Corporation,Food & Beverage,https://news.google.com/rss/search?q=Starbucks&hl=en-US&gl=US&ceid=US:en
+Kraft Heinz,The Kraft Heinz Company,Food & Beverage,https://news.google.com/rss/search?q=Kraft%20Heinz&hl=en-US&gl=US&ceid=US:en
+Danone,Groupe Danone,Food & Beverage,https://news.google.com/rss/search?q=Danone&hl=en-US&gl=US&ceid=US:en
+Mondelez International,Mondelez,Food & Beverage,https://news.google.com/rss/search?q=Mondelez%20International&hl=en-US&gl=US&ceid=US:en
+General Mills,General Mills Inc.,Food & Beverage,https://news.google.com/rss/search?q=General%20Mills&hl=en-US&gl=US&ceid=US:en
+Johnson & Johnson,J&J,Pharma & Healthcare,https://news.google.com/rss/search?q=Johnson%20%26%20Johnson&hl=en-US&gl=US&ceid=US:en
+Pfizer,Pfizer Inc.,Pharma & Healthcare,https://news.google.com/rss/search?q=Pfizer&hl=en-US&gl=US&ceid=US:en
+Moderna,Moderna Inc.,Pharma & Healthcare,https://news.google.com/rss/search?q=Moderna&hl=en-US&gl=US&ceid=US:en
+Merck & Co.,Merck,Pharma & Healthcare,https://news.google.com/rss/search?q=Merck%20%26%20Co.&hl=en-US&gl=US&ceid=US:en
+McKesson,McKesson Corporation,Pharma & Healthcare,https://news.google.com/rss/search?q=McKesson&hl=en-US&gl=US&ceid=US:en
+Cardinal Health,Cardinal Health Inc.,Pharma & Healthcare,https://news.google.com/rss/search?q=Cardinal%20Health&hl=en-US&gl=US&ceid=US:en
+AstraZeneca,AstraZeneca PLC,Pharma & Healthcare,https://news.google.com/rss/search?q=AstraZeneca&hl=en-US&gl=US&ceid=US:en
+Novartis,Novartis AG,Pharma & Healthcare,https://news.google.com/rss/search?q=Novartis&hl=en-US&gl=US&ceid=US:en
+Roche,Roche Holding AG,Pharma & Healthcare,https://news.google.com/rss/search?q=Roche&hl=en-US&gl=US&ceid=US:en
+Medtronic,Medtronic PLC,Pharma & Healthcare,https://news.google.com/rss/search?q=Medtronic&hl=en-US&gl=US&ceid=US:en
+Nike,Nike Inc.,Apparel & Footwear,https://news.google.com/rss/search?q=Nike&hl=en-US&gl=US&ceid=US:en
+Adidas,Adidas AG,Apparel & Footwear,https://news.google.com/rss/search?q=Adidas&hl=en-US&gl=US&ceid=US:en
+Under Armour,Under Armour Inc.,Apparel & Footwear,https://news.google.com/rss/search?q=Under%20Armour&hl=en-US&gl=US&ceid=US:en
+Puma,Puma SE,Apparel & Footwear,https://news.google.com/rss/search?q=Puma&hl=en-US&gl=US&ceid=US:en
+Gap Inc.,Gap,Apparel & Footwear,https://news.google.com/rss/search?q=Gap%20Inc.&hl=en-US&gl=US&ceid=US:en
+Levi Strauss & Co.,Levi's,Apparel & Footwear,https://news.google.com/rss/search?q=Levi%20Strauss%20%26%20Co.&hl=en-US&gl=US&ceid=US:en
+VF Corporation,VF Corp,Apparel & Footwear,https://news.google.com/rss/search?q=VF%20Corporation&hl=en-US&gl=US&ceid=US:en
+Uniqlo,Fast Retailing,Apparel & Footwear,https://news.google.com/rss/search?q=Uniqlo&hl=en-US&gl=US&ceid=US:en
+Lululemon,Lululemon Athletica,Apparel & Footwear,https://news.google.com/rss/search?q=Lululemon&hl=en-US&gl=US&ceid=US:en
+Skechers,Skechers USA,Apparel & Footwear,https://news.google.com/rss/search?q=Skechers&hl=en-US&gl=US&ceid=US:en
+General Electric,GE,Industrial & Manufacturing,https://news.google.com/rss/search?q=General%20Electric&hl=en-US&gl=US&ceid=US:en
+Siemens,Siemens AG,Industrial & Manufacturing,https://news.google.com/rss/search?q=Siemens&hl=en-US&gl=US&ceid=US:en
+3M,3M Company,Industrial & Manufacturing,https://news.google.com/rss/search?q=3M&hl=en-US&gl=US&ceid=US:en
+Caterpillar,Caterpillar Inc.,Industrial & Manufacturing,https://news.google.com/rss/search?q=Caterpillar&hl=en-US&gl=US&ceid=US:en
+Honeywell,Honeywell International,Industrial & Manufacturing,https://news.google.com/rss/search?q=Honeywell&hl=en-US&gl=US&ceid=US:en
+Boeing,The Boeing Company,Industrial & Manufacturing,https://news.google.com/rss/search?q=Boeing&hl=en-US&gl=US&ceid=US:en
+Airbus,Airbus SE,Industrial & Manufacturing,https://news.google.com/rss/search?q=Airbus&hl=en-US&gl=US&ceid=US:en
+ABB,ABB Ltd,Industrial & Manufacturing,https://news.google.com/rss/search?q=ABB&hl=en-US&gl=US&ceid=US:en
+Schneider Electric,Schneider Electric SE,Industrial & Manufacturing,https://news.google.com/rss/search?q=Schneider%20Electric&hl=en-US&gl=US&ceid=US:en
+Emerson Electric,Emerson,Industrial & Manufacturing,https://news.google.com/rss/search?q=Emerson%20Electric&hl=en-US&gl=US&ceid=US:en
+UPS,United Parcel Service,Logistics & Shipping,https://news.google.com/rss/search?q=UPS&hl=en-US&gl=US&ceid=US:en
+FedEx,FedEx Corporation,Logistics & Shipping,https://news.google.com/rss/search?q=FedEx&hl=en-US&gl=US&ceid=US:en
+DHL,DHL Group,Logistics & Shipping,https://news.google.com/rss/search?q=DHL&hl=en-US&gl=US&ceid=US:en
+Maersk,A.P. Moller-Maersk,Logistics & Shipping,https://news.google.com/rss/search?q=Maersk&hl=en-US&gl=US&ceid=US:en
+XPO Logistics,XPO Inc.,Logistics & Shipping,https://news.google.com/rss/search?q=XPO%20Logistics&hl=en-US&gl=US&ceid=US:en
+C.H. Robinson,C.H. Robinson Worldwide,Logistics & Shipping,https://news.google.com/rss/search?q=C.H.%20Robinson&hl=en-US&gl=US&ceid=US:en
+DSV,DSV A/S,Logistics & Shipping,https://news.google.com/rss/search?q=DSV&hl=en-US&gl=US&ceid=US:en
+Kuehne + Nagel,Kuehne + Nagel International,Logistics & Shipping,https://news.google.com/rss/search?q=Kuehne%20%2B%20Nagel&hl=en-US&gl=US&ceid=US:en
+Ryder System,Ryder,Logistics & Shipping,https://news.google.com/rss/search?q=Ryder%20System&hl=en-US&gl=US&ceid=US:en
+J.B. Hunt,J.B. Hunt Transport Services,Logistics & Shipping,https://news.google.com/rss/search?q=J.B.%20Hunt&hl=en-US&gl=US&ceid=US:en
+Procter & Gamble,P&G,Consumer Goods,https://news.google.com/rss/search?q=Procter%20%26%20Gamble&hl=en-US&gl=US&ceid=US:en
+Colgate-Palmolive,Colgate,Consumer Goods,https://news.google.com/rss/search?q=Colgate-Palmolive&hl=en-US&gl=US&ceid=US:en
+Kimberly-Clark,Kimberly-Clark Corporation,Consumer Goods,https://news.google.com/rss/search?q=Kimberly-Clark&hl=en-US&gl=US&ceid=US:en
+L'Oréal,L'Oreal Group,Consumer Goods,https://news.google.com/rss/search?q=L%27Or%C3%A9al&hl=en-US&gl=US&ceid=US:en
+Reckitt Benckiser,Reckitt,Consumer Goods,https://news.google.com/rss/search?q=Reckitt%20Benckiser&hl=en-US&gl=US&ceid=US:en
+Church & Dwight,Church & Dwight Co.,Consumer Goods,https://news.google.com/rss/search?q=Church%20%26%20Dwight&hl=en-US&gl=US&ceid=US:en
+Estée Lauder,The Estee Lauder Companies,Consumer Goods,https://news.google.com/rss/search?q=Est%C3%A9e%20Lauder&hl=en-US&gl=US&ceid=US:en
+Clorox,The Clorox Company,Consumer Goods,https://news.google.com/rss/search?q=Clorox&hl=en-US&gl=US&ceid=US:en
+Kellanova,formerly Kellogg's,Consumer Goods,https://news.google.com/rss/search?q=Kellanova&hl=en-US&gl=US&ceid=US:en
+Mars Incorporated,Mars,Consumer Goods,https://news.google.com/rss/search?q=Mars%20Incorporated&hl=en-US&gl=US&ceid=US:en
+Dow Inc.,Dow Chemical,Chemicals Energy & Materials,https://news.google.com/rss/search?q=Dow%20Inc.&hl=en-US&gl=US&ceid=US:en
+BASF,BASF SE,Chemicals Energy & Materials,https://news.google.com/rss/search?q=BASF&hl=en-US&gl=US&ceid=US:en
+ExxonMobil,Exxon Mobil Corporation,Chemicals Energy & Materials,https://news.google.com/rss/search?q=ExxonMobil&hl=en-US&gl=US&ceid=US:en
+Shell,Shell PLC,Chemicals Energy & Materials,https://news.google.com/rss/search?q=Shell&hl=en-US&gl=US&ceid=US:en
+DuPont,DuPont de Nemours,Chemicals Energy & Materials,https://news.google.com/rss/search?q=DuPont&hl=en-US&gl=US&ceid=US:en
+LyondellBasell,LyondellBasell Industries,Chemicals Energy & Materials,https://news.google.com/rss/search?q=LyondellBasell&hl=en-US&gl=US&ceid=US:en
+Corning,Corning Inc.,Chemicals Energy & Materials,https://news.google.com/rss/search?q=Corning&hl=en-US&gl=US&ceid=US:en
+Owens Corning,Owens Corning Inc.,Chemicals Energy & Materials,https://news.google.com/rss/search?q=Owens%20Corning&hl=en-US&gl=US&ceid=US:en
+Qualcomm,Qualcomm Inc.,Semiconductors & Components,https://news.google.com/rss/search?q=Qualcomm&hl=en-US&gl=US&ceid=US:en
+Texas Instruments,TI,Semiconductors & Components,https://news.google.com/rss/search?q=Texas%20Instruments&hl=en-US&gl=US&ceid=US:en
