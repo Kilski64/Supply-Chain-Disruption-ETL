@@ -51,8 +51,6 @@ project-root\
     feed_events_located.jsonl       + locations, matched facilities
     supply_chain.db                 final database
   frs_national_single\              extracted EPA facility data (large, gitignore)
-  national_single.zip               cached EPA download (large, gitignore)
-  sec_company_tickers.json          cached SEC ticker lookup (only used by rss_links_script.py)
 ```
 
 ## Stage Details
